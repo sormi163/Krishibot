@@ -1,0 +1,21 @@
+# KrishiBot - Python dependencies
+# For the laptop server and test tools: web_app.py, live_camera.py, test_model.py
+# Install with:  pip install -r requirements.txt
+
+torch
+torchvision
+timm
+opencv-python
+numpy
+Pillow
+requests
+flask
+pandas
+
+# The training notebooks (notebooks/*.ipynb) were run on Kaggle / Google Colab,
+# which already provide the libraries below. Install them only to run the
+# notebooks on your own computer:
+# scikit-learn
+# matplotlib
+# seaborn
+# gradio
